@@ -48,6 +48,10 @@ function updateDistances() {
     document.getElementById("range1").setAttribute("r", d1);
     document.getElementById("range2").setAttribute("r", d2);
     document.getElementById("range3").setAttribute("r", d3);
+
+    document.getElementById("distance1").textContent = (d1 / 10).toFixed(1) + " km";
+document.getElementById("distance2").textContent = (d2 / 10).toFixed(1) + " km";
+document.getElementById("distance3").textContent = (d3 / 10).toFixed(1) + " km";
 }
 
 updateDistances();
