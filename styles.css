@@ -35,3 +35,10 @@ body {
     gap: 200px;
     justify-content: center;
 }
+
+.stat {
+    background-color: red;
+    margin-top: 10px;
+    border-radius: 10px;
+    padding: 4px;
+}
