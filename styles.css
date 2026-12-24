@@ -16,3 +16,10 @@ body {
 #receiver {
     cursor: grab;
 }
+
+.boundary {
+    fill: none;
+    stroke: #40586e;
+    stroke-width: 2;
+    pointer-events: none;
+}
