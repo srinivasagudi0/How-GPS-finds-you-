@@ -22,6 +22,10 @@ document.addEventListener('pointermove', (event) => {
 
         you.setAttribute("cx", x);
         you.setAttribute("cy", y);
+        you.setAttribute("cx", x);
+        you.setAttribute("cy", y);
+
+        updateDistances();
     }
 });
 
