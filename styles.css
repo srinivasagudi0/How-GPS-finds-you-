@@ -1,0 +1,18 @@
+body {
+    background: black;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+#map {
+    width: 99%;
+    max-width: 800px;
+    background: #1b8112b0;
+    border-radius: 15px;
+    touch-action: none;
+}
+
+#receiver {
+    cursor: grab;
+}
