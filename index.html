@@ -49,6 +49,75 @@
 
         <p id="explanation"></p>
 
+        <div class="Explanation">
+            <h2>How Does GPS Find You?</h2>
+
+            <p>Have you ever wondered how your phone knows
+            exactly where you are? The answer lies in a
+            system called <strong>GPS (Global Positioning
+            System).</strong></p>
+
+            <p>GPS satellites constantly transmit signals.
+            Your device estimates its distance from each
+            satellite using the time these signals take
+            to arrive.</p>
+
+            <hr>
+
+            <h2>Understanding Trilateration</h2>
+
+            <p><strong>Trilateration</strong> is a mathematical
+            technique used to determine a location using
+            distances from known points.</p>
+
+            <h3>One Satellite</h3>
+            <p>Knowing your distance from one satellite
+            creates a circle of possible locations.
+            You could be <em>anywhere along that circle.</em></p>
+
+            <h3>Two Satellites</h3>
+            <p>Adding a second satellite creates another
+            circle. The circles usually intersect at
+            <strong>two possible locations.</strong></p>
+
+            <h3>Three Satellites</h3>
+            <p>A third satellite eliminates the ambiguity.
+            The point where all three circles intersect
+            represents <strong>your exact location</strong>
+            in this simplified model.</p>
+
+            <hr>
+
+            <h2>Try It Yourself!</h2>
+
+            <ol>
+                <li>Drag the white receiver around the map.</li>
+                <li>Observe how the distances change.</li>
+                <li>Switch between one, two and three satellites.</li>
+                <li>Notice how additional satellites narrow
+                down the possible locations.</li>
+            </ol>
+
+            <hr>
+
+            <h2>What About Real GPS?</h2>
+
+            <p>Our simulation uses a simplified
+            <strong>two-dimensional model.</strong>
+            Real GPS works in three dimensions and
+            typically requires at least four satellites
+            to determine position and correct clock errors.</p>
+
+            <blockquote>
+                <em>GPS finds your location by measuring
+                distances, not angles.</em>
+            </blockquote>
+
+            <small>Note: The distances displayed in this
+            simulation are illustrative, not actual
+            satellite distances.</small>
+        </div>
+
         <script src="script.js"></script>
     </body>
 </html>
