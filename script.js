@@ -51,3 +51,25 @@ function updateDistances() {
 }
 
 updateDistances();
+
+function setSatellites(count) {
+    for (let i = 1; i <= 3; i++) {
+        document.getElementById("range" + i).style.display =
+            i <= count ? "" : "none";
+
+        document.getElementById("distance" + i)
+            .parentElement.style.opacity =
+            i <= count ? "1" : "0.3";
+    }
+
+    let explanations = [
+        "You could be anywhere along this circle.",
+        "There are usually two possible locations.",
+        "Your location has been determined!"
+    ];
+
+    document.getElementById("explanation").textContent =
+        explanations[count - 1];
+}
+
+setSatellites(3);
