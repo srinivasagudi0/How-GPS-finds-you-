@@ -1,12 +1,11 @@
 const map = document.getElementById('map');
 const you = document.getElementById('receiver');
-
 let dragging = false;
 
-document.addEventListener('pointerdown', (event) => {
+you.addEventListener('pointerdown', (event) => {
     dragging = true;
     you.setPointerCapture(event.pointerId);
-})
+});
 
 document.addEventListener('pointermove', (event) => {
     if (dragging) {
@@ -18,12 +17,18 @@ document.addEventListener('pointermove', (event) => {
         let position = point.matrixTransform(
             map.getScreenCTM().inverse()
         );
-        you.setAttribute("cx", position.x);
-        you.setAttribute("cy", position.y);
+        let x = Math.max(8, Math.min(592, position.x));
+        let y = Math.max(8, Math.min(392, position.y));
+
+        you.setAttribute("cx", x);
+        you.setAttribute("cy", y);
     }
-})
+});
 
 document.addEventListener('pointerup', (event) => {
     dragging = false;
-})
+});
 
+document.addEventListener('pointercancel', (event) => {
+    dragging = false;
+});
