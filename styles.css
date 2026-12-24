@@ -42,3 +42,14 @@ body {
     border-radius: 10px;
     padding: 4px;
 }
+
+button {
+    background-color: rgb(0, 162, 255);
+    border: none;
+    color: white;
+    text-align: center;
+    font-size: 16px;
+    margin: 25px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
