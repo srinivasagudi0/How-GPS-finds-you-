@@ -22,3 +22,8 @@ document.addEventListener('pointermove', (event) => {
         you.setAttribute("cy", position.y);
     }
 })
+
+document.addEventListener('pointerup', (event) => {
+    dragging = false;
+})
+
