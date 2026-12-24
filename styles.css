@@ -29,3 +29,9 @@ body {
     pointer-events: none;
     opacity: 0.7;
 }
+
+#stats {
+    display: flex;
+    gap: 200px;
+    justify-content: center;
+}
