@@ -32,3 +32,18 @@ document.addEventListener('pointerup', (event) => {
 document.addEventListener('pointercancel', (event) => {
     dragging = false;
 });
+
+function updateDistances() {
+    let x = Number(you.getAttribute("cx"));
+    let y = Number(you.getAttribute("cy"));
+
+    let d1 = Math.hypot(x - 100, y - 80);
+    let d2 = Math.hypot(x - 500, y - 80);
+    let d3 = Math.hypot(x - 300, y - 340);
+
+    document.getElementById("range1").setAttribute("r", d1);
+    document.getElementById("range2").setAttribute("r", d2);
+    document.getElementById("range3").setAttribute("r", d3);
+}
+
+updateDistances();
